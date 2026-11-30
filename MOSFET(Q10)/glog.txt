@@ -1,0 +1,84 @@
+
+****************************************************************************
+***                       Sentaurus Workbench gsub                       ***
+***                          Version V-2023.12                           ***
+***                      (2.8515123, x86_64, Linux)                      ***
+***                                                                      ***
+***                Copyright (c) 1994-2023 Synopsys, Inc.                ***
+***                                                                      ***
+***  This software and the associated documentation are confidential     ***
+***  and proprietary to Synopsys, Inc.  Your use or disclosure of this   ***
+***  software is subject to the terms and conditions of a written        ***
+***  license agreement between you, or your company, and Synopsys, Inc.  ***
+****************************************************************************
+
+gsub is running on host 'cdsl02.cdsl.iitbbs.ac.in' by user 'cdsllab'
+Binary '/cad/synopsys/sentaurus/V-2023.12/tcad/current/linux64/bin/../lib/gsub0'
+Command line options '-verbose -swb_pid 1434855 -q local:default -e 10 /home/cdsllab/EC19Pr/MOSFET_Copy_Copy'
+Current directory '/home/cdsllab/EC19Pr'
+Project organization 'Traditional'
+Some relevant environment variables:
+	STROOT=/cad/synopsys/sentaurus/V-2023.12
+	STRELEASE=current
+	STROOT_LIB=/cad/synopsys/sentaurus/V-2023.12/tcad/current/lib
+	STDB=/home/cdsllab/EC19Pr
+	DATEX=/cad/synopsys/sentaurus/V-2023.12/tcad/current/lib/datexcodes.txt
+	DISPLAY=:1
+
+Starting swblm daemon...OK
+Project '/home/cdsllab/EC19Pr/MOSFET_Copy_Copy'
+Application mode : traditional
+11:51:06 Sep 11 2026 <MOSFET_Copy_Copy> submitted to the batch system
+Loading global queue configuration file '/cad/synopsys/sentaurus/V-2023.12/queues/gqueues.dat'...ok
+Loading project tree '/home/cdsllab/EC19Pr/MOSFET_Copy_Copy/gtree.dat'
+>>>>> Preprocessing the project to run in normal mode
+Loading jobs and dependence graph '"/home/cdsllab/EC19Pr/MOSFET_Copy_Copy/gexec.cmd"'
+INITIALIZING PREPROCESSOR:
+Loading project tree '/home/cdsllab/EC19Pr/MOSFET_Copy_Copy/gtree.dat'
+Loading project variables '/home/cdsllab/EC19Pr/MOSFET_Copy_Copy/gvars.dat'
+--Get files to preprocess...
+--Create file handlers...
+--Read the toolflow...
+--Analyze tool-file dependencies...
+--Read all nodes to preprocess...
+--Group nodes into experiments...
+--Get all variables...
+--Get all parameters...
+PREPROCESSOR SUCCESSFULLY INITIALIZED.
+PREPROCESSING STEP 1:
+Reading file /home/cdsllab/EC19Pr/MOSFET_Copy_Copy/mos_dvs.cmd
+Reading file /home/cdsllab/EC19Pr/MOSFET_Copy_Copy/Eqbm_des.cmd
+Reading file /home/cdsllab/EC19Pr/MOSFET_Copy_Copy/Id_Vds_des.cmd
+Reading file /home/cdsllab/EC19Pr/MOSFET_Copy_Copy/Id_Vgs_des.cmd
+Reading file /home/cdsllab/EC19Pr/MOSFET_Copy_Copy/breakdown_des.cmd
+PREPROCESSING STEP 2:
+---------------------------------------
+Preprocessing file /home/cdsllab/EC19Pr/MOSFET_Copy_Copy/mos_dvs.cmd for node 10
++++Node successfully preprocessed+++
+Writing 'gexec.cmd'
+Loading jobs and dependence graph '"/home/cdsllab/EC19Pr/MOSFET_Copy_Copy/gexec.cmd"'
+>>>>>>>>>> job '10' status changed from 'none' to 'queued'
+-----------------------------------------------------------------
+queue "local:default" - 10
+-----------------------------------------------------------------
+>>>>>>>>>> Initializing back-end schedulers...
+>>>>>>>> Loaded Schedulers are ... local
+local% initialize 'local' scheduler data
+>>>>> List of Active Schedulers : local
+<<<<<<<<<<
+>>>>>>>>>> job '10' status changed from 'queued' to 'ready'
+>>>>>>>>>> os_rm /home/cdsllab/EC19Pr/MOSFET_Copy_Copy/n10_dvs.job
+local% submit job 10 for local execution
+>>>>>>>>>> job '10' status changed from 'ready' to 'pending'
+local% exec /cad/synopsys/sentaurus/V-2023.12/bin/gjob -verbose -nice 19   -job 10 -swb_pid 1434855 -gsub_pid 1463480 -gsub_host cdsl02.cdsl.iitbbs.ac.in -gsub_port 41995  "/home/cdsllab/EC19Pr/MOSFET_Copy_Copy"
+>>>>>>>>>> job '10' status changed from 'pending' to 'running'
+11:51:07 Sep 11 2026     job 10 <sde> started on host 'cdsl02.cdsl.iitbbs.ac.in': "sde -e -l n10_dvs.cmd"
+>>>>>>>>>> job '10' status changed from 'running' to 'done'
+11:51:11 Sep 11 2026 +++ job 10 <sde> done: exit(0)
+
+SCHEDULING REPORT
++++ done     : 10
+
+11:51:14 Sep 11 2026 <MOSFET_Copy_Copy> done (8 sec)
+>>>>>> Writing to status file 8
+gsub exits with status 0
